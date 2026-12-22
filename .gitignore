@@ -1,0 +1,12 @@
+node_modules/
+cache/
+frames/
+*.ndjson
+*.tsv
+paths.txt
+local.txt
+next-paths.txt
+sample.log
+baseline/
+scan-errors.txt
+*.csv
